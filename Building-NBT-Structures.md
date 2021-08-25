@@ -138,7 +138,7 @@ tb.AddShort("shortTest", 32767);
 ```
 </details>
 
-As you can see, it is far more expansive, but much easier to follow. You won't be fighting your IDE trying to "fix" your indenting, and it will in fact be assisting you visualizing the working scope of each section of the document.
+As you can see, it is far more expressive and easier to follow. You won't be fighting your IDE trying to "fix" your indenting, and it will in fact be assisting you visualizing the working scope of each section of the document.
 
 ***
 
