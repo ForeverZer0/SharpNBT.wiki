@@ -1,4 +1,4 @@
-For being an extremely simple format, NBT has a few different "flavors" that all widely used to add some more challenge in creating a single API surface that covers all of them. While SharpNBT abstracts all this away to consumers of the library with a single enumeration setting, it is important to understand the differences for what you might encounter in the wild if building tooling based on this library.
+For being an extremely simple format, NBT has a few different "flavors" that are all widely used to add some more challenge in creating a single API surface that covers all of them. While SharpNBT abstracts all this away to consumers of the library with a single enumeration setting, it is important to understand the differences for what you might encounter in the wild if building tooling based on this library.
 
 # Java
 
