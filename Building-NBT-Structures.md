@@ -77,7 +77,7 @@ While it definitely is not the prettiest way to accomplish the task, and it coul
 
 ### Contexts
 
-The second (recommended) way to accomplish this is through the use of the `NewCompound` and `NewList` methods. Instead of needing to be paired with a closing `EndCompound`/`EndList` method, they return a `Context` object that implements the `IDisposable` interface. The actual object are lightweight and rather unremarkable, and do not actually contain any unmanaged resources, but they do allow for it to be used in a `using` block. This has two distinct advantages:
+The second (recommended) way to accomplish this is through the use of the `NewCompound` and `NewList` methods. Instead of needing to be paired with a closing `EndCompound`/`EndList` method, they return a `Context` object that implements the `IDisposable` interface. The actual object is very lightweight and rather unremarkable, and do not actually contain any unmanaged resources, but they do allow for it to be used in a `using` block. This has two distinct advantages:
 
 1. It makes the current scope of the `TagBuilder` easily distinguishable, as it matches perfectly with the code.
 2. The Compound/List tag for the context is automatically closed when the block exits.
